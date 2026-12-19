@@ -1,0 +1,11 @@
+{
+  "order": 4,
+  "category": "Math",
+  "difficulty": "Easy",
+  "title": "Factorial",
+  "time_limit": 1.0,
+  "memory_limit_mb": 64,
+  "output_limit_kb": 64,
+  "max_processes": 8,
+  "checker": "trailing"
+}

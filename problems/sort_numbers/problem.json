@@ -1,0 +1,11 @@
+{
+  "order": 10,
+  "category": "Algorithms",
+  "difficulty": "Medium",
+  "title": "Sort the Numbers",
+  "time_limit": 2.0,
+  "memory_limit_mb": 128,
+  "output_limit_kb": 2048,
+  "max_processes": 8,
+  "checker": "tokens"
+}
