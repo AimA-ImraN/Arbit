@@ -22,6 +22,10 @@ Thumbs.db
 desktop.ini
 ~$*
 
-# Word copies and old reports (the PDF report is kept)
+# report documents (kept on the PC, not uploaded)
 *.docx
-Tiny_Online_Judge_Report.pdf
+*.pdf
+
+# project write-ups (kept on the PC, not uploaded)
+REPORT.md
+TEST_RESULTS.md
