@@ -1,0 +1,27 @@
+# build output and runtime data (created when the judge runs)
+build/
+data/
+logs/
+__pycache__/
+*.pyc
+
+# secrets and local settings
+.env
+.env.*
+*.key
+*.pem
+.venv/
+venv/
+
+# editor / OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# Word copies and old reports (the PDF report is kept)
+*.docx
+Tiny_Online_Judge_Report.pdf
